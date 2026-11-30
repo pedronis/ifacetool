@@ -34,8 +34,8 @@ snapd:wayland > wayland
 snapd:x11 > x11
 : alsa
 : cups-control
-: gnome-46-2404
-: gpu-2404
+: gnome-core26
+: gpu-2604
 : network-observe
 : password-manager-service
 : pcscd
